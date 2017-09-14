@@ -1,4 +1,5 @@
 1. Unzip - let's say in "C:\sonarqube" or "/etc/sonarqube", the SonarQube distribution once it's downloaded. (Download Page)
+`https://www.sonarqube.org/`
 
 2. Start the SonarQube server:
 On Windows, execute:
